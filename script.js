@@ -40,7 +40,7 @@ checkbox.addEventListener('change', (e) => {
 
 /* Eventlyssnare för skriver i fält */
 for (let i = 0; i < textField.length; i++) {
-    textField[i].addEventListener('input', handleEvent);
+    textField[i].addEventListener('blur', handleEvent);
 }
 
 /* Eventlyssnare för ta bort knapp */
